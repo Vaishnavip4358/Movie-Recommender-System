@@ -1,0 +1,25 @@
+
+## 1. Activate your Virtual Environment
+Ensure the .venv folder is active. On Windows, run:
+
+.venv\Scripts\activate
+
+## 2. Install Dependencies
+Install the necessary libraries. Run this command:
+
+pip install streamlit pandas
+
+## 3. Run the App
+Start the web interface using the streamlit run command followed by your filename:
+
+streamlit run App.py
+
+------------------------------
+## Troubleshooting Tips
+
+* Data Files: Ensure movie_dict.pkl and similarity.pkl are in the same folder as App.py. The code will crash if these pickle files cannot be found to load the data.
+* The "gemini" error: The error in the terminal occurred because gemini is not a recognized system command. Always use streamlit run for these types of Python projects.
+* Browser: After running the command, a local URL (usually http://localhost:8501) will appear. Click it to view your app.
+
+The recommend function seems to be missing the similarity filtering.
+
